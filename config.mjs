@@ -25,7 +25,7 @@ export const site = {
 // As demais lojas exigem link gerado no painel de cada programa de afiliados.
 // Os modelos abaixo usam {termo} como marcação e servem apenas como fallback de busca.
 export const afiliados = {
-  amazonTag: '',
+  amazonTag: 'lulodbeast656-20',
   lojas: [
     {
       id: 'amazon',
