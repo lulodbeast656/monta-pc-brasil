@@ -34,6 +34,8 @@ jobs:
     env:
       SITE_URL: ${{ vars.SITE_URL }}
       SITE_BASE: ${{ vars.SITE_BASE }}
+      GOOGLE_VERIFICACAO: ${{ vars.GOOGLE_VERIFICACAO }}
+      ADSENSE_ID: ${{ vars.ADSENSE_ID }}
     steps:
       - uses: actions/checkout@v4
 
