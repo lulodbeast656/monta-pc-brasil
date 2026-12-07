@@ -118,7 +118,9 @@ export const afiliados = {
   ],
   // Texto obrigatório de identificação de publicidade (CONAR / Portaria SENACON 3/2026).
   aviso:
-    'Esta página contém links de parceria. Se você comprar por eles, podemos receber uma comissão, sem custo extra para você.'
+    'Esta página contém links de parceria. Se você comprar por eles, podemos receber uma comissão, sem custo extra para você.',
+  // Declaração exigida pelo Acordo Operacional do Programa de Associados Amazon.
+  avisoAmazon: 'Como associado da Amazon, ganho comissões de compras qualificadas.'
 };
 
 // Categorias das ferramentas interativas.
