@@ -13,6 +13,8 @@ export const site = {
   // Token do Google Search Console (método "tag HTML"). Preencha com o valor que
   // o Google informar em search.google.com/search-console → Verificar propriedade.
   googleVerificacao: process.env.GOOGLE_VERIFICACAO || '',
+  // ID de editor do Google AdSense (formato ca-pub-0000000000000000).
+  adsenseId: process.env.ADSENSE_ID || '',
   // Ano de referência exibido em algumas páginas.
   ano: 2026
 };
