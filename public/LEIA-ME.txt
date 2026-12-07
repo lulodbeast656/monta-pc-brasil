@@ -1,0 +1,5 @@
+Coloque aqui os arquivos que precisam ficar na raiz do site publicado.
+
+Exemplo: o arquivo `googleXXXX.html` que o Google Search Console pede para
+verificar a propriedade do domínio. O build copia tudo o que estiver nesta pasta
+(ignorando arquivos que começam com ponto) para a raiz de `dist/`.

@@ -1,0 +1,33 @@
+{
+  "aviso": "O índice de desempenho é uma estimativa de ordem de grandeza, com base 100 na peça de referência de cada categoria. Não é medição de bancada e varia conforme o jogo, o programa, a resolução e as demais peças do PC.",
+  "pares": [
+    { "tipo": "cpu", "a": "cpu-ryzen-5-5600", "b": "cpu-ryzen-5-5600g" },
+    { "tipo": "cpu", "a": "cpu-ryzen-5-5600", "b": "cpu-ryzen-5-5500" },
+    { "tipo": "cpu", "a": "cpu-ryzen-5-5600", "b": "cpu-i5-12400f" },
+    { "tipo": "cpu", "a": "cpu-ryzen-5-7600", "b": "cpu-i5-13400f" },
+    { "tipo": "cpu", "a": "cpu-ryzen-5-7600", "b": "cpu-ryzen-5-5600" },
+    { "tipo": "cpu", "a": "cpu-ryzen-7-7800x3d", "b": "cpu-ryzen-9-9800x3d" },
+    { "tipo": "cpu", "a": "cpu-ryzen-7-7800x3d", "b": "cpu-i7-14700k" },
+    { "tipo": "cpu", "a": "cpu-ryzen-5-7600", "b": "cpu-ryzen-7-7700" },
+    { "tipo": "cpu", "a": "cpu-i5-12400f", "b": "cpu-i5-13400f" },
+    { "tipo": "cpu", "a": "cpu-i5-13400f", "b": "cpu-i5-14400f" },
+    { "tipo": "cpu", "a": "cpu-ryzen-5-5600", "b": "cpu-ryzen-7-5700x" },
+    { "tipo": "cpu", "a": "cpu-ryzen-5-5500", "b": "cpu-ryzen-5-4500" },
+    { "tipo": "cpu", "a": "cpu-ryzen-7-5800x3d", "b": "cpu-ryzen-7-7800x3d" },
+    { "tipo": "cpu", "a": "cpu-i5-14400f", "b": "cpu-ryzen-5-9600x" },
+    { "tipo": "gpu", "a": "gpu-msi-rtx-4060-ventus", "b": "gpu-msi-rtx-3060-ventus" },
+    { "tipo": "gpu", "a": "gpu-msi-rtx-4060-ventus", "b": "gpu-sapphire-rx-6600-pulse" },
+    { "tipo": "gpu", "a": "gpu-msi-rtx-4060-ventus", "b": "gpu-powercolor-rx-7600-fighter" },
+    { "tipo": "gpu", "a": "gpu-msi-rtx-4060-ventus", "b": "gpu-msi-rtx-4060-ti-ventus" },
+    { "tipo": "gpu", "a": "gpu-msi-rtx-4070-ventus", "b": "gpu-gigabyte-rtx-4070-super-gaming-oc" },
+    { "tipo": "gpu", "a": "gpu-msi-rtx-5060-ventus", "b": "gpu-msi-rtx-4060-ventus" },
+    { "tipo": "gpu", "a": "gpu-msi-rtx-5070-ventus", "b": "gpu-msi-rtx-4070-ventus" },
+    { "tipo": "gpu", "a": "gpu-asus-dual-rtx-5060-ti", "b": "gpu-msi-rtx-4060-ti-ventus" },
+    { "tipo": "gpu", "a": "gpu-sapphire-rx-7800-xt-pulse", "b": "gpu-msi-rtx-4070-ventus" },
+    { "tipo": "gpu", "a": "gpu-sapphire-rx-6600-pulse", "b": "gpu-gigabyte-gtx-1650-oc" },
+    { "tipo": "gpu", "a": "gpu-msi-rtx-3060-ventus", "b": "gpu-sapphire-rx-6600-pulse" },
+    { "tipo": "gpu", "a": "gpu-msi-rtx-5060-ventus", "b": "gpu-asus-dual-rtx-5060-ti" },
+    { "tipo": "gpu", "a": "gpu-sapphire-rx-7800-xt-pulse", "b": "gpu-msi-rtx-5070-ventus" },
+    { "tipo": "gpu", "a": "gpu-msi-rtx-3050-ventus", "b": "gpu-msi-rtx-3060-ventus" }
+  ]
+}

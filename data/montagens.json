@@ -1,0 +1,115 @@
+{
+  "aviso": "As montagens abaixo são exemplos de configuração, não recomendações de compra. Não há preço informado: o custo depende da loja, da região e do momento. Cada montagem passa pela mesma verificação de compatibilidade das ferramentas deste site.",
+  "montagens": [
+    {
+      "slug": "entrada",
+      "nome": "Montagem de entrada",
+      "faixa": "Entrada",
+      "resumo": "Para estudos, trabalho e navegação, usando o vídeo integrado do processador e sem placa de vídeo dedicada.",
+      "publico": "Quem usa o PC para tarefas de escritório, aulas online e navegação, e quer deixar espaço para uma placa de vídeo no futuro.",
+      "pecas": {
+        "cpu": "cpu-ryzen-5-5600g",
+        "placaMae": "pm-asrock-a520m-hdv",
+        "memoria": "mem-kingston-fury-16-ddr4-3200",
+        "gpu": "nenhum",
+        "cooler": "cooler-amd-wraith-stealth",
+        "gabinete": "gab-pichau-hx100",
+        "fonte": "fonte-msi-mag-a550bn",
+        "ssd": "ssd-kingston-nv3-500"
+      },
+      "notas": [
+        "O processador tem vídeo integrado: não é preciso placa de vídeo para ter imagem.",
+        "A fonte de 550 W deixa folga para instalar uma placa de vídeo de consumo moderado depois.",
+        "O gabinete compacto aceita placas de vídeo de até 300 mm: confira o modelo antes de comprar."
+      ]
+    },
+    {
+      "slug": "custo-beneficio",
+      "nome": "Montagem custo-benefício",
+      "faixa": "Custo-benefício",
+      "resumo": "Jogos em 1080p com placa de vídeo dedicada, mantendo o conjunto em peças de preço mais acessível do catálogo.",
+      "publico": "Quem quer jogar em 1080p sem gastar em plataforma nova: plataforma AM4 com memória DDR4.",
+      "pecas": {
+        "cpu": "cpu-ryzen-5-5600",
+        "placaMae": "pm-gigabyte-b550m-ds3h",
+        "memoria": "mem-corsair-lpx-16-ddr4-3200",
+        "gpu": "gpu-sapphire-rx-6600-pulse",
+        "cooler": "cooler-deepcool-ag400",
+        "gabinete": "gab-pichau-hx100",
+        "fonte": "fonte-corsair-cx650",
+        "ssd": "ssd-kingston-nv3-1tb"
+      },
+      "notas": [
+        "A placa de vídeo de 193 mm cabe com folga no gabinete compacto.",
+        "O cooler de 150 mm fica dentro do limite de 155 mm do gabinete: não troque por um modelo mais alto sem conferir.",
+        "A memória em dois pentes de 8 GB aproveita o dual channel da placa-mãe."
+      ]
+    },
+    {
+      "slug": "intermediario",
+      "nome": "Montagem intermediária",
+      "faixa": "Intermediário",
+      "resumo": "Jogos em 1080p com folga para multitarefa, com 32 GB de memória e plataforma Intel de 13ª geração.",
+      "publico": "Quem joga, trabalha com planilhas pesadas e quer um PC que dure alguns anos sem troca de plataforma.",
+      "pecas": {
+        "cpu": "cpu-i5-13400f",
+        "placaMae": "pm-gigabyte-b760m-ds3h-ddr4",
+        "memoria": "mem-kingston-fury-32-ddr4-3200",
+        "gpu": "gpu-msi-rtx-4060-ventus",
+        "cooler": "cooler-deepcool-ak400",
+        "gabinete": "gab-cm-masterbox-q300l",
+        "fonte": "fonte-msi-mag-a650bn",
+        "ssd": "ssd-wd-blue-sn580-1tb"
+      },
+      "notas": [
+        "A placa-mãe é a versão DDR4: não compre memória DDR5 para esta configuração.",
+        "O processador não tem vídeo integrado; a imagem vem da placa de vídeo.",
+        "O cooler de 155 mm cabe nos 159 mm do gabinete, com pouca folga."
+      ]
+    },
+    {
+      "slug": "gamer",
+      "nome": "Montagem gamer",
+      "faixa": "Gamer",
+      "resumo": "Jogos em 1440p com plataforma AM5, memória DDR5 e placa de vídeo de 16 GB.",
+      "publico": "Quem quer jogar em 1440p com taxa de quadros alta e já entrar na plataforma AM5, que tem espaço para upgrades.",
+      "pecas": {
+        "cpu": "cpu-ryzen-5-7600",
+        "placaMae": "pm-gigabyte-b650m-ds3h",
+        "memoria": "mem-kingston-fury-32-ddr5-5600",
+        "gpu": "gpu-sapphire-rx-7800-xt-pulse",
+        "cooler": "cooler-deepcool-ak400",
+        "gabinete": "gab-nzxt-h5-flow",
+        "fonte": "fonte-corsair-rm750",
+        "ssd": "ssd-wd-black-sn850x-1tb"
+      },
+      "notas": [
+        "A placa de vídeo de 313 mm usa quase toda a folga de 365 mm do gabinete: confira o modelo exato antes de comprar.",
+        "A plataforma AM5 usa apenas memória DDR5.",
+        "O processador tem vídeo integrado, útil para testar o PC sem a placa de vídeo."
+      ]
+    },
+    {
+      "slug": "alto-desempenho",
+      "nome": "Montagem de alto desempenho",
+      "faixa": "Alto desempenho",
+      "resumo": "Jogos em 1440p e 4K, edição de vídeo e renderização, com processador de 12 núcleos e placa de vídeo de 12 GB.",
+      "publico": "Quem trabalha com vídeo, 3D ou busca desempenho alto em jogos sem ir para plataformas de estação de trabalho.",
+      "pecas": {
+        "cpu": "cpu-ryzen-9-9800x3d",
+        "placaMae": "pm-asus-tuf-b650-plus",
+        "memoria": "mem-corsair-vengeance-32-ddr5-6000",
+        "gpu": "gpu-asus-tuf-rtx-5070",
+        "cooler": "cooler-deepcool-ak620",
+        "gabinete": "gab-nzxt-h7-flow",
+        "fonte": "fonte-corsair-rm850",
+        "ssd": "ssd-samsung-990-pro-1tb"
+      },
+      "notas": [
+        "A placa de vídeo de 348 mm ocupa três slots e precisa de um gabinete espaçoso: o escolhido aceita até 408 mm.",
+        "O cooler de 160 mm cabe nos 185 mm do gabinete.",
+        "A fonte de 850 W mantém a margem de 30% mesmo com os picos de consumo da placa de vídeo."
+      ]
+    }
+  ]
+}

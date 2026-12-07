@@ -1,0 +1,15 @@
+{
+  "name": "pc-montagem",
+  "version": "1.0.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "description": "Site estático sobre montagem de PCs: compatibilidade entre peças e onde comprar.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node build.mjs",
+    "servir": "node scripts/servir.mjs",
+    "teste": "node scripts/testar.mjs",
+    "links": "node scripts/verificar-links.mjs"
+  }
+}
